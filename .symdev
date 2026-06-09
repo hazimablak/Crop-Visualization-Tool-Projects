@@ -1,0 +1,18 @@
+{
+  "project_id" : 2130,
+  "project_name" : "Crop-Visualization-Tool-Projects",
+  "language" : "PROCESSİNG",
+  "ai_chat_id" : "1THvBVCHFxwILO5sZO__A7u0uJGNcpS1F",
+  "active_llm_provider" : "gemini",
+  "ai_chat_sessions" : {
+    "gemini" : "1THvBVCHFxwILO5sZO__A7u0uJGNcpS1F"
+  },
+  "last_opened" : 1780987303530,
+  "symdev_account_email" : "software.developer7286@gmail.com",
+  "llm_account_email" : "ablakhazim1071@gmail.com",
+  "github_repo_url" : null,
+  "build_command" : "taskkill /F /IM java.exe 2>nul & taskkill /F /IM javaw.exe 2>nul & mvn clean package",
+  "run_command" : "java -jar target/CropVisualizationTool.jar",
+  "open_browser_url" : null,
+  "arduino_board" : null
+}
